@@ -1,0 +1,13 @@
+.env
+.vscpde
+
+*.pyc
+.DS_Store
+_pycache_/
+
+venv/
+
+.streamlit/
+
+dist/
+.streamlit/secrets.toml
